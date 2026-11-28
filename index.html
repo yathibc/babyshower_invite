@@ -9,12 +9,15 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" as="image" href="public/couple-photo.webp" fetchpriority="high">\n  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="ambient" aria-hidden="true"><span></span><span></span><span></span></div>
   <div class="petal-field" aria-hidden="true">
     <i>✿</i><i>❀</i><i>✧</i><i>✿</i><i>❀</i><i>✧</i><i>✿</i><i>❀</i>
+  </div>
+  <div class="star-field" aria-hidden="true">
+    <i>✦</i><i>✧</i><i>·</i><i>✦</i><i>✧</i><i>·</i><i>✦</i><i>✧</i>
   </div>
   <header class="site-header">
     <a class="monogram" href="#top" aria-label="Varsha Yatheendra home">VY</a>
@@ -59,7 +62,7 @@
       <div class="section-wrap story-grid">
         <div class="story-image reveal">
           <div class="image-mat">
-            <img src="public/varsha-maternity.webp" alt="Varsha in a soft blush maternity dress" loading="lazy">
+            <img src="public/varsha-maternity.webp" alt="Varsha in a soft blush maternity dress" loading="lazy" decoding="async">
           </div>
           <span class="image-note">A beautiful new chapter</span>
         </div>
@@ -109,7 +112,7 @@
     <section class="venue-section" id="venue">
       <div class="section-wrap venue-layout">
         <div class="venue-photo reveal">
-          <img src="public/rashi-venue.webp" alt="Decorated entrance of Rashi Venue" loading="lazy">
+          <img src="public/rashi-venue.webp" alt="Decorated entrance of Rashi Venue" loading="lazy" decoding="async">
           <span class="venue-photo-label">Your destination</span>
         </div>
         <div class="venue-copy reveal reveal-delay">
@@ -118,7 +121,7 @@
           <p class="venue-address">ITI Employees Layout,<br>Annapurneshwari Nagar,<br>Bengaluru, Karnataka 560091</p>
           <a class="button button-primary" href="https://maps.app.goo.gl/WkD1gAFfT6GfDmdF9" target="_blank" rel="noopener">Open in Google Maps <span>↗</span></a>
           <a class="qr-card" href="https://maps.app.goo.gl/WkD1gAFfT6GfDmdF9" target="_blank" rel="noopener" aria-label="Scan or open the Rashi Venue location">
-            <img src="public/venue-qr.png" alt="QR code for Rashi Venue location" loading="lazy">
+            <img src="public/venue-qr.png" alt="QR code for Rashi Venue location" loading="lazy" decoding="async">
             <div><strong>Scan for directions</strong><span>Open the venue location on your phone</span></div>
             <span class="qr-arrow" aria-hidden="true">↗</span>
           </a>

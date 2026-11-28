@@ -320,3 +320,39 @@ h1{
   .calendar-link{width:100%}
   .closing:before,.closing:after{font-size:52px;top:18%}
 }
+
+
+/* V6 polish: soft stardust layered with the existing falling petals */
+.star-field{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:3}
+.star-field i{position:absolute;top:-8%;font-style:normal;font-size:13px;color:#c49a61;opacity:0;will-change:transform,opacity;animation:stardust-fall 18s linear infinite}
+.star-field i:nth-child(1){left:15%;animation-delay:-5s;font-size:12px}
+.star-field i:nth-child(2){left:37%;animation-delay:-12s;font-size:17px}
+.star-field i:nth-child(3){left:56%;animation-delay:-2s;font-size:22px}
+.star-field i:nth-child(4){left:72%;animation-delay:-9s;font-size:11px}
+.star-field i:nth-child(5){left:88%;animation-delay:-15s;font-size:16px}
+.star-field i:nth-child(6){left:5%;animation-delay:-7s;font-size:19px}
+.star-field i:nth-child(7){left:48%;animation-delay:-16s;font-size:10px}
+.star-field i:nth-child(8){left:96%;animation-delay:-3s;font-size:13px}
+@keyframes stardust-fall{
+  0%{transform:translate3d(0,-4vh,0) rotate(0) scale(.7);opacity:0}
+  12%{opacity:.55}
+  48%{transform:translate3d(24px,48vh,0) rotate(100deg) scale(1);opacity:.42}
+  88%{opacity:.35}
+  100%{transform:translate3d(-18px,112vh,0) rotate(220deg) scale(.75);opacity:0}
+}
+.petal-field{z-index:2}
+.hero-photo-wrap{animation:hero-arrive 1.15s cubic-bezier(.2,.75,.2,1) both}
+@keyframes hero-arrive{from{opacity:0;transform:translate3d(0,20px,0) rotate(3deg)}to{opacity:1;transform:translate3d(0,0,0) rotate(1.5deg)}}
+.photo-stamp{animation:stamp-settle 1s .35s cubic-bezier(.2,.8,.2,1) both}
+@keyframes stamp-settle{from{opacity:0;transform:translate3d(-8px,10px,0) rotate(-18deg) scale(.82)}to{opacity:1;transform:translate3d(0,0,0) rotate(-10deg) scale(1)}}
+.event-card-wide,.qr-card,.venue-photo,.image-mat{transition:transform .35s ease,box-shadow .35s ease}
+.event-card-wide:hover,.qr-card:hover{transform:translateY(-4px)}
+@media(max-width:560px){
+  .star-field i:nth-child(even){display:none}
+  .petal-field i:nth-child(even){display:none}
+  .hero-photo-wrap{animation-duration:.8s}
+}
+@media(prefers-reduced-motion:reduce){
+  .star-field,.petal-field{display:none}
+  .hero-photo-wrap,.photo-stamp{animation:none}
+}
